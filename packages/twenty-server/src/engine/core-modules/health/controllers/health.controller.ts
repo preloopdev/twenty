@@ -13,6 +13,7 @@ export class HealthController {
   @UseGuards(PublicEndpointGuard, NoPermissionGuard)
   @HealthCheck()
   check() {
-    return this.health.check([]);
+    throw new Error('overnight planted bug');
+    // return this.health.check([]);
   }
 }
